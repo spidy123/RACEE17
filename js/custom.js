@@ -10,12 +10,10 @@
 	1. DROPDOWN MENU
 	2. SUPERSLIDES SLIDER
 	3. NEWS SLIDER
-	4. SKILL CIRCLE
 	5. WOW SMOOTH ANIMATIN
 	6. COURSE SLIDER
 	7. TUTORS SLIDER
 	8. BOOTSTRAP TOOLTIP
-	9. PRELOADER
 	10. EVENTS SLIDER
 	11. GALLERY SLIDER
 	12. SCROLL TOP BUTTON
@@ -61,18 +59,6 @@ jQuery(function($){
 	});   
     
 
-
-	/* ----------------------------------------------------------- */
-	/*  4. SKILL CIRCLE
-	/* ----------------------------------------------------------- */
-
-	$('#myStathalf').circliful();
-	$('#myStat').circliful();
-	$('#myStathalf2').circliful();
-	$('#myStat2').circliful();
-	$('#myStat3').circliful();
-	$('#myStat4').circliful();
-	$('#myStathalf3').circliful();
 
 	/* ----------------------------------------------------------- */
 	/*  5. WOW SMOOTH ANIMATIN
@@ -177,21 +163,6 @@ jQuery(function($){
 	/* ----------------------------------------------------------- */
 		$('.soc_tooltip').tooltip('hide')
 
-
-
-	/* ----------------------------------------------------------- */
-	/*  9. PRELOADER 
-	/* ----------------------------------------------------------- */
-	  window.addEventListener('DOMContentLoaded', function() {
-        new QueryLoader2(document.querySelector("body"), {
-            barColor: "#efefef",
-            backgroundColor: "#111",
-            percentage: true,
-            barHeight: 1,
-            minimumTime: 200,
-            fadeOutTime: 1000
-        });
-    });
 
 
     /* ----------------------------------------------------------- */
